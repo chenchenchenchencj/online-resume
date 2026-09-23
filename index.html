@@ -242,6 +242,42 @@
               </div>
             </article>
 
+            <article class="project-card" data-project="legal-rag">
+              <header class="item-heading">
+                <div>
+                  <p class="project-company">浙江大华技术股份有限公司</p>
+                  <h3>智能法律咨询客服系统</h3>
+                </div>
+                <p class="project-role">后端开发</p>
+              </header>
+              <p class="tech-list" aria-label="技术栈">
+                <span>Spring Boot 3.5</span><span>LangChain4j</span
+                ><span>Milvus</span><span>Redis</span><span>MySQL</span
+                ><span>DashScope</span><span>SSE</span><span>JWT</span>
+              </p>
+              <p class="project-intro">
+                基于 RAG 的法律问答助手，通过法规检索与大模型生成带条款引用的可追溯回答。
+              </p>
+              <ul class="achievement-list">
+                <li>
+                  <strong>知识库：</strong>自研 LegalArticleSplitter，按“章 → 节 →
+                  条”切分 73 篇法规并保留来源元信息。
+                </li>
+                <li>
+                  <strong>向量检索：</strong>使用通义千问 Embedding 生成 1536
+                  维向量，结合 Top-K 与 minScore 过滤。
+                </li>
+                <li>
+                  <strong>双 Agent 审核：</strong>由 LegalAgent 生成、LegalReviewer
+                  审核并触发问题回答重生成。
+                </li>
+                <li>
+                  <strong>自动评测：</strong>自建 8
+                  类场景评测集并调优切片参数，整体召回率由 62% 提升至 85%。
+                </li>
+              </ul>
+            </article>
+
             <article class="project-card" data-project="browser-pilot">
               <header class="item-heading">
                 <div>
@@ -285,42 +321,6 @@
                   >GitHub</a
                 >
               </div>
-            </article>
-
-            <article class="project-card" data-project="legal-rag">
-              <header class="item-heading">
-                <div>
-                  <p class="project-company">浙江大华技术股份有限公司</p>
-                  <h3>智能法律咨询客服系统</h3>
-                </div>
-                <p class="project-role">后端开发</p>
-              </header>
-              <p class="tech-list" aria-label="技术栈">
-                <span>Spring Boot 3.5</span><span>LangChain4j</span
-                ><span>Milvus</span><span>Redis</span><span>MySQL</span
-                ><span>DashScope</span><span>SSE</span><span>JWT</span>
-              </p>
-              <p class="project-intro">
-                基于 RAG 的法律问答助手，通过法规检索与大模型生成带条款引用的可追溯回答。
-              </p>
-              <ul class="achievement-list">
-                <li>
-                  <strong>知识库：</strong>自研 LegalArticleSplitter，按“章 → 节 →
-                  条”切分 73 篇法规并保留来源元信息。
-                </li>
-                <li>
-                  <strong>向量检索：</strong>使用通义千问 Embedding 生成 1536
-                  维向量，结合 Top-K 与 minScore 过滤。
-                </li>
-                <li>
-                  <strong>双 Agent 审核：</strong>由 LegalAgent 生成、LegalReviewer
-                  审核并触发问题回答重生成。
-                </li>
-                <li>
-                  <strong>自动评测：</strong>自建 8
-                  类场景评测集并调优切片参数，整体召回率由 62% 提升至 85%。
-                </li>
-              </ul>
             </article>
 
             <article class="project-card" data-project="travel-agent">
@@ -368,7 +368,7 @@
               <p>
                 <strong>GPA 3.38 / 4（专业约前 20%）</strong
                 >；优秀研究生干部（前 5%）、两次校级奖学金（前 15%）；一篇 SCI
-                论文在投、一篇 EI 会议论文已检索、三项专利已授权。
+                论文在投、一篇 EI 会议论文已检索、四项专利已授权。
               </p>
             </article>
             <article class="education-item">
