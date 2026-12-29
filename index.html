@@ -1,406 +1,226 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="陈梁宇，全栈开发工程师，专注 AI Agent 应用与平台工程。"
-    />
-    <title>陈梁宇 · 全栈开发工程师</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <article class="resume-sheet" aria-labelledby="resume-title">
-      <header class="resume-header">
-        <p class="eyebrow">AI Agent Engineering · Full-stack Development</p>
-        <h1 id="resume-title">陈梁宇</h1>
-        <p class="role">全栈开发工程师</p>
-        <p class="summary">
-          聚焦 AI Agent 应用与平台工程，能够从产品问题出发完成架构设计、全栈开发、部署与稳定性治理。
-        </p>
-        <address class="contact-list" aria-label="联系方式">
-          <span>25 岁</span>
-          <a href="tel:17743466275">17743466275</a>
-          <a href="mailto:2542774185@qq.com">2542774185@qq.com</a>
-          <a
-            href="https://github.com/chenchenchenchencj"
-            target="_blank"
-            rel="noopener noreferrer"
-            >GitHub</a
-          >
-          <span>约 9 个月实习经验（两段）</span>
-        </address>
-      </header>
-
-      <main>
-        <section
-          id="highlights"
-          class="resume-section"
-          aria-labelledby="highlights-title"
-        >
-          <h2 id="highlights-title" class="section-title">核心亮点</h2>
-          <div class="section-frame highlight-grid">
-            <article class="highlight">
-              <strong>约前 20%</strong>
-              <span>硕士 GPA 3.38 / 4</span>
-            </article>
-            <article class="highlight">
-              <strong>近 800</strong>
-              <span>开源项目累计 Stars</span>
-            </article>
-            <article class="highlight" aria-label="自研 ReAct Agent 执行引擎">
-              <strong>自研</strong>
-              <span>ReAct Agent 执行引擎</span>
-            </article>
-            <article
-              class="highlight highlight-with-note"
-              tabindex="0"
-              aria-label="本机 AI 调用日志处理量 240 亿以上，Cursor 100 加 Codex 140"
-            >
-              <strong>240 亿+</strong>
-              <span>Cursor 100 + Codex 140</span>
-              <em>极度厌恶低效率，把重复劳动交给 Agent。</em>
-            </article>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="陈梁宇的 AI Agent 开发作品集。企业流程编排、文档工作流、长篇创作、模型网关与自动评测。">
+  <title>陈梁宇 · AI Agent 与全栈开发</title>
+  <link rel="stylesheet" href="./styles.css?v=portfolio2">
+  <script defer src="./stack.js"></script>
+  <script defer src="./portfolio.js"></script>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><i class="logo" aria-hidden="true"></i>陈梁宇</a>
+      <nav aria-label="站内导航">
+        <a href="#projects">项目作品</a><a href="#experience">实习经历</a><a href="#education">教育背景</a>
+      </nav>
+      <a class="github" aria-label="GitHub 个人主页" href="https://github.com/chenchenchenchencj" target="_blank" rel="noopener noreferrer">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.57.11.79-.24.79-.55v-2.14c-3.21.69-3.89-1.37-3.89-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.74-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.75 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.26 5.69.42.36.78 1.06.78 2.14v3.16c0 .31.21.67.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg>
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <div>
+        <p class="kicker">AI Agent Engineer</p>
+        <h1 id="intro">你好，我是<span>陈梁宇</span><em>.</em></h1>
+        <p class="bio">我在杭州做 AI Agent 与全栈开发。<br>我做过企业审批平台、文档处理工具和剧本创作助手，关注长任务如何在中断后恢复，以及用户如何核验结果。</p>
+        <div class="actions">
+          <a href="#projects" class="button primary">查看项目 <span aria-hidden="true">↓</span></a>
+          <a href="mailto:2542774185@qq.com" class="button"><i class="mail" aria-hidden="true"></i>联系我</a>
+        </div>
+      </div>
+      <canvas width="1200" height="920" id="stack" aria-hidden="true"></canvas>
+    </section>
+    <section id="projects">
+      <div class="section-head">
+        <h2>项目作品</h2>
+        <div class="filters" role="group" aria-label="筛选项目" hidden>
+          <button aria-pressed="true" data-type="all">全部</button>
+          <button aria-pressed="false" data-type="app">Agent 应用</button>
+          <button aria-pressed="false" data-type="platform">平台工程</button>
+          <button aria-pressed="false" data-type="open">开源项目</button>
+        </div>
+      </div>
+      <div class="projects">
+        <article id="task-platform" data-type="platform">
+          <div class="cover task" aria-hidden="true">
+            <div class="flow">
+              <div class="node start"><i>▤</i>报销申请</div>
+              <div class="node judge"><i>✦</i>票据核验</div>
+              <div class="node pass"><i>✓</i>审批通过</div>
+              <div class="node review"><i>↺</i>人工复核</div>
+            </div>
           </div>
-        </section>
-
-        <section
-          id="experience"
-          class="resume-section"
-          aria-labelledby="experience-title"
-        >
-          <h2 id="experience-title" class="section-title">工作经历</h2>
-          <div class="section-frame timeline">
-            <article class="experience-item">
-              <div class="item-heading">
-                <div>
-                  <h3>NoDeskAI</h3>
-                  <p>Agent 全栈开发实习生</p>
-                </div>
-                <time datetime="2026-03/2026-09">2026.03 - 2026.09</time>
-              </div>
-              <p>
-                参与多 Agent 协作、AI 创作与企业任务编排平台开发，覆盖通信、上下文、工具调用、工作流与运行治理。
-              </p>
-            </article>
-            <article class="experience-item">
-              <div class="item-heading">
-                <div>
-                  <h3>浙江大华技术股份有限公司</h3>
-                  <p>后端开发实习生</p>
-                </div>
-                <time datetime="2025-09/2025-12">2025.09 - 2025.12</time>
-              </div>
-              <p>
-                负责智能法律咨询客服系统的法规知识库、RAG 检索、双 Agent 审核和自动化评测。
-              </p>
-            </article>
+          <div class="copy">
+            <h3>Task Platform</h3>
+            <p>把业务人员口述的审批规则变成可执行的流程图。财务报销和招聘已上线，支持人工审批、失败重试和结果追溯。</p>
+            <small>NestJS · TypeScript · Temporal</small>
+            <div class="case">
+              <h4>从一句需求到流程图</h4>
+              <p>在 NoDeskAI，我与业务、产品和客户梳理需求，负责业务翻译 Agent 和技术配置开发。遇到缺失的分支条件，Agent 通过 Tool Calling 检索资料并追问，再用 Zod 校验草稿，生成可编辑的 BusinessFlow。</p>
+              <h4>模板升级后，旧任务按哪一版重试？</h4>
+              <p>将节点依赖、I/O Schema 和工具凭据引用编译为 JobSpec。JobInstance 绑定发布快照，节点按 TaskRun 快照执行。即使有人改了模板，运行中的任务仍按启动时的配置重试。</p>
+              <h4>审批恢复与自动评测</h4>
+              <p>参与 Temporal 父子 Workflow 编排，用 Activity 处理节点超时和重试，收到审批 Signal 后恢复调度。评测按关键词命中率和执行状态打分，未命中时可以回查对应节点的输出和错误。</p>
+              <a href="https://task-platform-staging.nodesk.tech/console/jobs">访问平台（需登录） ↗</a>
+            </div>
           </div>
-        </section>
-
-        <section
-          id="projects"
-          class="resume-section"
-          aria-labelledby="projects-title"
-        >
-          <h2 id="projects-title" class="section-title">重点项目</h2>
-          <div class="project-stack">
-            <article class="project-card" data-project="nodeskclaw">
-              <header class="item-heading">
-                <div>
-                  <p class="project-company">NoDeskAI</p>
-                  <h3>NoDeskClaw — AI 赛博办公室 / Agent 协作平台</h3>
-                </div>
-                <p class="project-role">开源项目 · 760+ Stars / 141+ Forks</p>
-              </header>
-              <p class="tech-list" aria-label="技术栈">
-                <span>FastAPI</span><span>Vue 3</span><span>Kubernetes</span
-                ><span>Docker</span><span>SSE</span><span>WebSocket</span
-                ><span>Hermes 消息总线</span>
-              </p>
-              <p class="project-intro">
-                让产品、开发、测试等 AI 员工在独立 K8s 实例中协同工作，内置 5 套办公室模板，覆盖 18 个 AI 员工角色。
-              </p>
-              <ul class="achievement-list">
-                <li>
-                  <strong>Agent 协作消息：</strong
-                  >完成目标员工校验、工作区上下文绑定、消息持久化、前端实时推送与实例转发，让任务可靠流转。
-                </li>
-                <li>
-                  <strong>稳定通信：</strong>使用 WebSocket Tunnel
-                  重写实例认证、心跳保活、断线重连和流式回复链路。
-                </li>
-                <li>
-                  <strong>共享上下文：</strong
-                  >设计共享黑板，让 Agent 读取目标、历史、任务与他人结论，并回写阶段成果。
-                </li>
-                <li>
-                  <strong>模板部署：</strong
-                  >参与模板更新、删除、名称校验和部署进度展示，降低虚拟团队搭建成本。
-                </li>
-              </ul>
-              <div class="project-actions">
-                <a
-                  class="project-link"
-                  href="https://github.com/NoDeskAI/nodeskclaw"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >GitHub</a
-                >
-              </div>
-            </article>
-
-            <article class="project-card" data-project="luoshen">
-              <header class="item-heading">
-                <div>
-                  <p class="project-company">NoDeskAI</p>
-                  <h3>洛神 AI 剧本创作平台</h3>
-                </div>
-                <p class="project-role">Agent 全栈开发</p>
-              </header>
-              <p class="tech-list" aria-label="技术栈">
-                <span>FastAPI</span><span>async SQLAlchemy</span
-                ><span>PostgreSQL + pgvector</span><span>Vue 3</span
-                ><span>SSE</span><span>自研 ReAct Agent</span>
-              </p>
-              <p class="project-intro">
-                按“故事核 → 大纲 → 分场”引导用户完成剧本或小说创作，自研 ReAct 循环并编排 18 个创作类工具。
-              </p>
-              <ul class="achievement-list">
-                <li>
-                  <strong>ReAct 引擎：</strong>实现 Thought → Action → Observation
-                  循环，以白名单、Skill 动态注入和阶段感知控制工具。
-                </li>
-                <li>
-                  <strong>Skill 供给：</strong>通过 CompositeSkillProvider
-                  聚合文件、Langfuse 和数据库，按需加载 SOP，控制 Prompt Token。
-                </li>
-                <li>
-                  <strong>项目隔离与 MCP：</strong>自动注入并隐藏 project_id，支持
-                  Agent 运行时动态扩展远程工具。
-                </li>
-                <li>
-                  <strong>长期记忆：</strong>结合摘要阈值、滑动窗口和 Memory
-                  Compass，将关键设定写入 pgvector。
-                </li>
-              </ul>
-              <div class="project-actions">
-                <a
-                  class="project-link"
-                  href="https://luoshen-nightly.nodesk.tech/login"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >在线体验</a
-                >
-              </div>
-            </article>
-
-            <article class="project-card" data-project="task-platform">
-              <header class="item-heading">
-                <div>
-                  <p class="project-company">NoDeskAI</p>
-                  <h3>Task Platform — AI Agent 企业任务编排中台</h3>
-                </div>
-                <p class="project-role">Agent 全栈开发</p>
-              </header>
-              <p class="tech-list" aria-label="技术栈">
-                <span>NestJS</span><span>TypeScript</span><span>Next.js</span
-                ><span>Temporal</span><span>Prisma</span
-                ><span>PostgreSQL</span><span>Redis</span><span>MinIO</span
-                ><span>Docker</span><span>Kubernetes</span>
-              </p>
-              <p class="project-intro">
-                将企业需求拆解为 Project、Job、Task，多阶段完成编排、Agent 执行、人工审核、异常回流和结果交付。
-              </p>
-              <ul class="achievement-list">
-                <li>
-                  <strong>编排主链路：</strong>基于 Temporal
-                  管理多步骤执行、审核、失败重试和结果交付。
-                </li>
-                <li>
-                  <strong>企业集成：</strong
-                  >统一封装飞书、企业微信和钉钉的通知、审批、文件与通讯录 API。
-                </li>
-                <li>
-                  <strong>人工审核：</strong
-                  >支持高风险节点审批及通过、退回、拒绝后的自动继续或异常处理。
-                </li>
-                <li>
-                  <strong>运行治理：</strong
-                  >整合状态、耗时、异常率、人工介入、Token 消耗和结果文件等数据。
-                </li>
-              </ul>
-              <div class="project-actions">
-                <a
-                  class="project-link"
-                  href="https://task-platform-staging.nodesk.tech/console/jobs"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >在线体验</a
-                >
-              </div>
-            </article>
-
-            <article class="project-card" data-project="legal-rag">
-              <header class="item-heading">
-                <div>
-                  <p class="project-company">浙江大华技术股份有限公司</p>
-                  <h3>智能法律咨询客服系统</h3>
-                </div>
-                <p class="project-role">后端开发</p>
-              </header>
-              <p class="tech-list" aria-label="技术栈">
-                <span>Spring Boot 3.5</span><span>LangChain4j</span
-                ><span>Milvus</span><span>Redis</span><span>MySQL</span
-                ><span>DashScope</span><span>SSE</span><span>JWT</span>
-              </p>
-              <p class="project-intro">
-                基于 RAG 的法律问答助手，通过法规检索与大模型生成带条款引用的可追溯回答。
-              </p>
-              <ul class="achievement-list">
-                <li>
-                  <strong>知识库：</strong>自研 LegalArticleSplitter，按“章 → 节 →
-                  条”切分 73 篇法规并保留来源元信息。
-                </li>
-                <li>
-                  <strong>向量检索：</strong>使用通义千问 Embedding 生成 1536
-                  维向量，结合 Top-K 与 minScore 过滤。
-                </li>
-                <li>
-                  <strong>双 Agent 审核：</strong>由 LegalAgent 生成、LegalReviewer
-                  审核并触发问题回答重生成。
-                </li>
-                <li>
-                  <strong>自动评测：</strong>自建 8
-                  类场景评测集并调优切片参数，整体召回率由 62% 提升至 85%。
-                </li>
-              </ul>
-            </article>
-
-            <article class="project-card" data-project="browser-pilot">
-              <header class="item-heading">
-                <div>
-                  <p class="project-company">NoDeskAI</p>
-                  <h3>Browser Pilot · AI Agent 远程浏览器基础设施</h3>
-                </div>
-                <p class="project-role">开源项目开发</p>
-              </header>
-              <p class="tech-list" aria-label="技术栈">
-                <span>FastAPI</span><span>Docker</span><span>Selenium</span
-                ><span>Chrome</span><span>noVNC</span><span>PostgreSQL</span
-                ><span>S3</span><span>REST API</span><span>CLI</span>
-              </p>
-              <p class="project-intro">
-                面向 AI Agent 的远程浏览器基础设施，为每个任务提供容器级隔离的 Chrome 会话，并通过 REST API、CLI 与 Web UI 统一控制。
-              </p>
-              <ul class="achievement-list">
-                <li>
-                  <strong>会话隔离：</strong>每个会话运行于独立 Docker
-                  容器，集成 Selenium、noVNC 与 CDP 日志，兼顾自动化、实时查看和调试。
-                </li>
-                <li>
-                  <strong>Agent 接口：</strong>设计零依赖 bpilot CLI
-                  与机器可读 JSON 输出，覆盖导航、观察、点击、输入、截图和文件操作。
-                </li>
-                <li>
-                  <strong>网络与设备：</strong>支持 Direct、Clash、OpenVPN
-                  出口切换，以及桌面、移动设备预设和指纹控制。
-                </li>
-                <li>
-                  <strong>安全与存储：</strong>以私有 runtime-worker 代理 Docker
-                  控制，接入 S3 兼容 FileStore 与签名下载，隔离运行权限和存储凭据。
-                </li>
-              </ul>
-              <div class="project-actions">
-                <a
-                  class="project-link"
-                  href="https://github.com/NoDeskAI/browser-pilot"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >GitHub</a
-                >
-              </div>
-            </article>
-
-            <article class="project-card" data-project="travel-agent">
-              <header class="item-heading">
-                <div>
-                  <p class="project-company">每日互动 AI Agent 黑客松创意赛</p>
-                  <h3>基于 Dify 的旅行智能规划系统</h3>
-                </div>
-                <p class="project-role">2025.04 · 队长 / 系统架构设计与开发</p>
-              </header>
-              <p class="tech-list" aria-label="技术栈">
-                <span>Dify</span><span>DeepSeek-R1</span><span>Qwen 系列</span
-                ><span>ReAct Agent</span><span>高德 MCP</span
-                ><span>小红书 MCP</span><span>文生图模型</span>
-              </p>
-              <ul class="achievement-list">
-                <li>
-                  <strong>多模型工作流：</strong>集成 DeepSeek-R1、Qwen3、Qwen-Plus，以
-                  ReAct 驱动意图、采集、行程和图文输出。
-                </li>
-                <li>
-                  <strong>多源工具链：</strong
-                  >接入高德地图、小红书和天气 API，按天数与天气动态调整景点、美食和酒店推荐。
-                </li>
-              </ul>
-            </article>
+        </article>
+        <article id="flowdesk" data-type="app">
+          <div class="cover desk" aria-hidden="true">
+            <div class="sheet"><b>采购合同</b><i></i><i></i><mark>¥ 12,800.00</mark><i></i><i></i></div>
+            <div class="transfer">✦</div>
+            <div class="sheet fields"><b>提取结果</b><div>文件类型 <strong>采购合同</strong></div><div>合同金额 <strong>12,800.00</strong></div><div>币种 <strong>CNY</strong></div></div>
           </div>
-        </section>
-
-        <section
-          id="education"
-          class="resume-section"
-          aria-labelledby="education-title"
-        >
-          <h2 id="education-title" class="section-title">教育背景</h2>
-          <div class="section-frame timeline">
-            <article class="education-item">
-              <div class="item-heading">
-                <div>
-                  <h3>中国计量大学</h3>
-                  <p class="education-meta">信息与通信工程（硕士）</p>
-                </div>
-                <time datetime="2024-09/2027-06">2024.09 - 2027.06</time>
-              </div>
-              <p>
-                <strong>GPA 3.38 / 4（专业约前 20%）</strong
-                >；优秀研究生干部（前 5%）、两次校级奖学金（前 15%）；一篇 SCI
-                论文在投、一篇 EI 会议论文已检索、四项专利已授权。
-              </p>
-            </article>
-            <article class="education-item">
-              <div class="item-heading">
-                <div>
-                  <h3>长春电子科技学院</h3>
-                  <p class="education-meta">电子信息科学与技术（本科）</p>
-                </div>
-                <time datetime="2020-09/2024-06">2020.09 - 2024.06</time>
-              </div>
-              <p>校优秀毕业生；获得一次校一等奖学金、多次校二等奖学金。</p>
-            </article>
+          <div class="copy">
+            <h3>FlowDesk</h3>
+            <p>让业务人员用样本文档搭建工作流，在画布上试跑、修订和发布。点击提取结果中的字段，可以回到原文核对。</p>
+            <small>DeepSeek Harness · Cordis · TypeScript</small>
+            <div class="case">
+              <h4>两个 Agent 共用一张画布</h4>
+              <p>创作 Agent 根据需求和样本规划节点，业务人员可以直接编辑规则。发布后，项目 Agent 用这套流程批量处理文件、解释结果并导出数据。字段保留来源文件和页码，存在坐标时可高亮原文。</p>
+              <h4>批量试跑与版本冲突</h4>
+              <p>用草稿修订号检查并发写入。按会话、工具调用和文件序号生成独立幂等键，分别记录失败节点和因上游失败而中止的节点，通过 runId 回查单份文档。</p>
+              <h4>能力装配与回归评测</h4>
+              <p>基于 DeepSeek Harness 和 Cordis 开发 Capability SDK，校验来源后注册 Skill、工具和执行组件。加载中途失败时，按注册逆序回滚。评测固定样本与验收规则，只核验最终修订版的文件覆盖、字段类型和记录数，区分缺失字段与空值。</p>
+            </div>
           </div>
-        </section>
-
-        <section
-          id="profile"
-          class="resume-section"
-          aria-labelledby="profile-title"
-        >
-          <h2 id="profile-title" class="section-title">自我评价</h2>
-          <div class="section-frame profile-copy">
-            <p>
-              具备 AI Agent 应用与后端开发经验，熟悉自研 ReAct Agent、RAG、MCP、Function
-              Calling、SSE / WebSocket 通信和 Docker / K8s
-              部署等工程化场景；参与开源 Agent 项目，累计 GitHub 接近 800
-              Stars。能独立完成需求拆解、接口开发、问题排查、PR
-              协作和跨端联调，关注系统稳定性、可维护性与复杂问题定位。
-            </p>
+        </article>
+        <article id="luoshen" data-type="app">
+          <div class="cover script" aria-hidden="true">
+            <div class="screen"><b>洛神　 /　剧本工作台</b><div class="scene"><div>人物小传<br>故事大纲<br><strong>分场剧本</strong></div><div><b>第三场　江畔 · 夜</b><br>晚风吹过芦苇，远处亮起一盏灯。<br>她停下脚步，望向对岸。<i></i></div></div></div>
           </div>
-        </section>
-      </main>
-    </article>
-  </body>
+          <div class="copy">
+            <h3>洛神</h3>
+            <p>为长篇剧本搭建创作 Agent，串联人物设定、大纲和分场续写。项目中从构思到初稿的周期从约两个月缩短至约两周。</p>
+            <small>Python · ReAct · MCP · PostgreSQL</small>
+            <div class="case">
+              <h4>规划与写作分工</h4>
+              <p>在 NoDeskAI 从零搭建创作运行时。规划 Agent 在 ReAct 循环中调度工具，把工具结果按 tool_call_id 回填给模型，借助 SSE 将生成内容和执行进度推送给工作台。</p>
+              <h4>按写作阶段加载 Skill</h4>
+              <p>用 CompositeSkillProvider 聚合文件、Langfuse 与数据库中的 Skill。模型先读取摘要，激活技能后再注入完整的写作指引，同时开放该阶段的工具。项目标识由服务端注入，MCP 用于扩展远程工具。</p>
+              <h4>正文回滚时，人物记忆也要回滚</h4>
+              <p>近期对话用滑动窗口和摘要管理，已完成章节中的人物关系和关键事件写入长期记忆。创建快照时把剧本和记忆绑定到同一版本，让续写沿用对应版本的设定。</p>
+              <a href="https://luoshen-nightly.nodesk.tech/login">打开创作工作台（需登录） ↗</a>
+            </div>
+          </div>
+        </article>
+        <article id="maas" data-type="platform">
+          <div class="cover gateway" aria-hidden="true">
+            <div class="screen"><b>Claw Eval　 /　任务回归</b><div class="stats"><span><strong>25</strong>评测任务</span><span><strong>8</strong>程序校验</span><span><strong>14</strong>模型评分</span><span><strong>3</strong>混合评分</span></div><div class="meter"></div></div>
+          </div>
+          <div class="copy">
+            <h3>NoDeskAI MaaS</h3>
+            <p>统一模型接入和用量结算。用 Claw Eval 在 25 个回归任务上比较不同模型的完成度、工具错误和调用成本。</p>
+            <small>Java · Spring Boot · Go · Python</small>
+            <div class="case">
+              <h4>网关接入与密钥管理</h4>
+              <p>为项目和用户签发短期 Endpoint Token，支持续期、吊销和 BYOK。网关校验调用身份后在服务端注入密钥，客户端无需保管完整的供应商凭据。</p>
+              <h4>一次调用如何落到账单</h4>
+              <p>图片和视频按规格预扣，LLM 在普通响应或 SSE 流结束后按实际 Token 结算。Go 网关异步发起扣费，Java 后端以账户行锁串行处理并发请求，在同一事务内按每日、月度、永久额度依次扣减并记账。</p>
+              <h4>从评分回查执行轨迹</h4>
+              <p>用 Python 搭建 Claw Eval。25 个任务中，8 个用程序校验，14 个用模型按标准评分，3 个组合两项得分。按任务时间窗读取会话 JSONL，关联工具调用、错误、Token 和耗时。</p>
+            </div>
+          </div>
+        </article>
+        <article id="nodeskclaw" data-type="open platform">
+          <div class="cover mesh" aria-hidden="true">
+            <div class="network"><b>产品 Agent</b><b>开发 Agent</b><b>测试 Agent</b><strong>MessageBus</strong></div>
+          </div>
+          <div class="copy">
+            <h3>NoDeskClaw</h3>
+            <p>让多个 Agent 在同一工作区交接任务。消息可以指定接收方，也可以交给当前队列最短的可达节点。</p>
+            <small>FastAPI · PostgreSQL · WebSocket · SSE</small>
+            <div class="case">
+              <h4>工作区内的消息路由</h4>
+              <p>参与 NoDeskAI 多 Agent 工作区的 MessageBus 开发。单播和多播按名称或节点 ID 解析目标并去重。广播沿拓扑用 BFS 找到可达节点，任播按队列深度选择负载最低者，深度相同时随机分派。</p>
+              <h4>并发消费与任务交接</h4>
+              <p>用 PostgreSQL 的 SKIP LOCKED 并发领取消息，以 NOTIFY 唤醒消费者，投递前通过幂等键去重。工作区保存前序消息和执行进展，接手的 Agent 沿用上下文继续任务，用户通过 WebSocket 或 SSE 查看进度。</p>
+              <a href="https://github.com/NoDeskAI/nodeskclaw">查看 GitHub 仓库 ↗</a>
+            </div>
+          </div>
+        </article>
+        <article id="legal-rag" data-type="app">
+          <div class="cover law" aria-hidden="true">
+            <div class="screen"><b>法规检索　 /　原评测集召回率</b><div class="comparison"><div>优化前<i></i>62%</div><div>优化后<i></i>85%</div></div></div>
+          </div>
+          <div class="copy">
+            <h3>智能法律咨询客服系统</h3>
+            <p>按法规章节和条款组织知识库，用独立 Agent 审核回答依据。在原有 8 类场景评测集上，召回率从 62% 提升至 85%。</p>
+            <small>Java · LangChain4j · Milvus · RAG</small>
+            <div class="case">
+              <h4>保留一条法规的完整语义</h4>
+              <p>在浙江大华负责法规知识库、检索调优和回答质检。开发 LegalArticleSplitter，将 73 篇法规按章、节、条解析，保留法规名和章节。超长条文按 800 字符递归切分，相邻片段重叠 100 字符。</p>
+              <h4>检索与引用审核</h4>
+              <p>用 text-embedding-v1 生成 1536 维向量，从 Milvus 检索得分不低于 0.5 的前三条结果。LegalAgent 生成带引用的回答，LegalReviewer 核查引用和回答范围，审核意见回传给生成端改写。</p>
+              <h4>离线评测</h4>
+              <p>在相同问题集上对比切片策略，用 Recall@3 观察候选条款覆盖，用 MRR 检查相关条款的排序。原评测集召回率提高了 23 个百分点。</p>
+            </div>
+          </div>
+        </article>
+        <article id="browser-pilot" data-type="open platform">
+          <div class="cover terminal" aria-hidden="true">
+            <div class="screen"><b>●　●　●　　　Browser Pilot</b><code>$ bpilot --help<br><span>Sessions　/　Tabs　/　Files</span><br>$ <i></i></code></div>
+          </div>
+          <div class="copy">
+            <h3>Browser Pilot</h3>
+            <p>为 Agent 提供隔离的浏览器会话。跨任务复用登录态，通过租约协调控制权，下载完成后可核对实际文件。</p>
+            <small>FastAPI · Docker · Selenium · CDP</small>
+            <div class="case">
+              <h4>把浏览器会话和单次任务分开</h4>
+              <p>通过 REST API 与 bpilot CLI 管理独立 Docker 容器中的 Chrome 会话。持久化 Profile 延续登录状态，用 Selenium 控制多标签页，通过 noVNC 查看浏览器现场。</p>
+              <h4>并发控制与文件核验</h4>
+              <p>用 DeviceLease 区分会话级与任务级控制权，支持续租、主动释放和到期回收。通过 CDP 监听下载，将文件状态、大小与操作记录关联，核对交付结果。</p>
+              <a href="https://github.com/NoDeskAI/browser-pilot">查看 GitHub 仓库 ↗</a>
+            </div>
+          </div>
+        </article>
+        <article id="travel-agent" data-type="app">
+          <div class="cover trip" aria-hidden="true">
+            <div class="screen"><b>杭州　 /　西湖一日游</b><div class="route"><span>曲院风荷</span><span>苏堤</span><span>花港观鱼</span></div></div>
+          </div>
+          <div class="copy">
+            <h3>旅行规划 Agent</h3>
+            <p>根据出行天数、兴趣和天气编排行程，结合地图与游记生成每天的路线、餐饮和住宿建议。</p>
+            <small>Dify · DeepSeek-R1 · Qwen · MCP</small>
+            <div class="case">
+              <h4>每日互动 AI Agent 黑客松创意赛</h4>
+              <p>2025 年 4 月担任队长，负责系统架构设计与开发。在 Dify 中编排意图识别、资料采集、行程规划和图文生成，接入 DeepSeek-R1 与 Qwen 系列模型。</p>
+              <h4>让行程跟着天气调整</h4>
+              <p>通过 MCP 接入高德地图和小红书，结合天气 API 获取目的地信息。根据出行天数与天气调整景点、美食和酒店推荐，再按天组织成图文计划。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="experience" class="history">
+      <h2>实习经历</h2>
+      <div>
+        <article><time>2026.03 – 2026.08</time><h3>NoDeskAI</h3><strong>Agent 全栈开发实习生</strong>
+          <p>负责业务翻译 Agent、技术配置和长篇创作运行时开发，参与企业流程编排与多 Agent 通信。开发模型网关计费和自动评测功能。</p></article>
+        <article><time>2025.09 – 2025.12</time><h3>浙江大华技术股份有限公司</h3><strong>后端开发实习生</strong>
+          <p>开发智能法律咨询客服系统，负责法规知识库、向量检索、回答审核及离线评测。</p></article>
+      </div>
+    </section>
+    <section id="education" class="history">
+      <h2>教育背景</h2>
+      <div>
+        <article><time>2024.09 – 2027.06</time><h3>中国计量大学</h3><strong>硕士 · 信息与通信工程　导师 · 章东平</strong>
+          <p>GPA 3.38/4（综合专业第二）。获企业奖学金、校级奖学金和优秀研究生干部。EI 论文已检索 1 篇，SCI 论文在投 1 篇，授权专利 4 项。</p>
+          <p>MICCAI STS 牙齿分割挑战赛团队排名为 2024 年第 10 名、2025 年第 4 名、2026 年第 1 名。</p></article>
+        <article><time>2020.10 – 2024.06</time><h3>长春电子科技学院</h3><strong>本科 · 电子信息科学与技术</strong>
+          <p>校优秀毕业生，获校一等奖学金及多次二等奖学金。通过英语 CET-4、CET-6。</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><strong>陈梁宇</strong><a href="mailto:2542774185@qq.com">2542774185@qq.com</a><a href="tel:17743466275">17743466275</a><a href="#top">回到顶部 ↑</a></footer>
+  <dialog aria-labelledby="case-title">
+    <form method="dialog"><button aria-label="关闭项目详情">×</button></form>
+    <div class="reading"></div>
+  </dialog>
+</body>
 </html>
