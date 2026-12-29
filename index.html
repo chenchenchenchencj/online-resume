@@ -29,7 +29,7 @@
             rel="noopener noreferrer"
             >GitHub</a
           >
-          <span>约 9 个月实习经验（两段）</span>
+          <span>三段实习经历</span>
         </address>
       </header>
 
@@ -75,6 +75,17 @@
             <article class="experience-item">
               <div class="item-heading">
                 <div>
+                  <h3>清瑶智能科技公司</h3>
+                  <p>FlowAgent 项目开发（实习）</p>
+                </div>
+              </div>
+              <p>
+                参与企业文档处理平台 FlowAgent 开发，围绕双 Agent 协作、可视化流程编排和工作流评测，让业务人员用样本文档试跑流程，发布后批量提取字段并回查原文。
+              </p>
+            </article>
+            <article class="experience-item">
+              <div class="item-heading">
+                <div>
                   <h3>NoDeskAI</h3>
                   <p>Agent 全栈开发实习生</p>
                 </div>
@@ -106,6 +117,37 @@
         >
           <h2 id="projects-title" class="section-title">重点项目</h2>
           <div class="project-stack">
+            <article class="project-card" data-project="flowagent">
+              <header class="item-heading">
+                <div>
+                  <p class="project-company">清瑶智能科技公司</p>
+                  <h3>FlowAgent — 企业文档处理工作流平台</h3>
+                </div>
+                <p class="project-role">Agent 全栈开发</p>
+              </header>
+              <p class="tech-list" aria-label="技术栈">
+                <span>TypeScript</span><span>DeepSeek Harness</span>
+                <span>Cordis</span><span>Capability SDK</span><span>NocoBase</span>
+              </p>
+              <p class="project-intro">
+                业务人员通过自然语言和样本文档搭建工作流，在画布上试跑、修改和发布。点击结果字段即可回查源文件与页码，有坐标时可高亮原文。
+              </p>
+              <ul class="achievement-list">
+                <li>
+                  <strong>双 Agent 协作：</strong>创作 Agent 根据需求规划节点，结合试跑结果修订配置。项目 Agent 执行已发布的工作流，批量处理文档、解释结果并导出数据。
+                </li>
+                <li>
+                  <strong>画布并发编辑与幂等试跑：</strong>用草稿修订号识别过期写入，按会话、工具调用和文件序号生成幂等键。区分失败节点和因上游失败而中止的节点，保留 runId 供逐份排查。
+                </li>
+                <li>
+                  <strong>插件加载与回滚：</strong>基于 DeepSeek Harness 和 Cordis 开发 Capability SDK，校验插件来源后注册 Skill、工具和执行组件。注册中途失败时逆序撤销已加载的能力。
+                </li>
+                <li>
+                  <strong>工作流评测：</strong>固定样本、需求和验收规则，对比不同模型及思考档位。只核验最终修订版的文件覆盖、字段类型和记录数，区分字段缺失与空值。
+                </li>
+              </ul>
+            </article>
+
             <article class="project-card" data-project="nodeskclaw">
               <header class="item-heading">
                 <div>
@@ -290,37 +332,6 @@
                 </li>
                 <li>
                   <strong>离线评测：</strong>在 8 类场景下用 Recall@3 和 MRR 对比切片策略，原评测集召回率由 62% 提升至 85%。
-                </li>
-              </ul>
-            </article>
-
-            <article class="project-card" data-project="flowdesk">
-              <header class="item-heading">
-                <div>
-                  <p class="project-company">项目经历</p>
-                  <h3>FlowDesk — 企业文档处理工作流平台</h3>
-                </div>
-                <p class="project-role">Agent 全栈开发</p>
-              </header>
-              <p class="tech-list" aria-label="技术栈">
-                <span>TypeScript</span><span>DeepSeek Harness</span>
-                <span>Cordis</span><span>Capability SDK</span><span>NocoBase</span>
-              </p>
-              <p class="project-intro">
-                业务人员通过自然语言和样本文档搭建工作流，在画布上试跑、修改和发布。点击结果字段即可回查源文件与页码，有坐标时可高亮原文。
-              </p>
-              <ul class="achievement-list">
-                <li>
-                  <strong>双 Agent 协作：</strong>创作 Agent 根据需求规划节点，结合试跑结果修订配置。项目 Agent 执行已发布的工作流，批量处理文档、解释结果并导出数据。
-                </li>
-                <li>
-                  <strong>画布并发编辑与幂等试跑：</strong>用草稿修订号识别过期写入，按会话、工具调用和文件序号生成幂等键。区分失败节点和因上游失败而中止的节点，保留 runId 供逐份排查。
-                </li>
-                <li>
-                  <strong>插件加载与回滚：</strong>基于 DeepSeek Harness 和 Cordis 开发 Capability SDK，校验插件来源后注册 Skill、工具和执行组件。注册中途失败时逆序撤销已加载的能力。
-                </li>
-                <li>
-                  <strong>工作流评测：</strong>固定样本、需求和验收规则，对比不同模型及思考档位。只核验最终修订版的文件覆盖、字段类型和记录数，区分字段缺失与空值。
                 </li>
               </ul>
             </article>
