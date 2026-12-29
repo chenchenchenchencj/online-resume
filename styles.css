@@ -1,14 +1,14 @@
 :root {
   color-scheme: light;
-  --page: #fff6d8;
-  --paper: #fffdf5;
-  --ink: #1f2630;
-  --muted: #596575;
-  --accent: #28798c;
-  --gold: #c79d59;
-  --line: #252b35;
-  --soft-line: #d9c9a4;
-  --accent-soft: #edf8f8;
+  --page: #eff3f8;
+  --paper: #fff;
+  --panel: #fbfdff;
+  --ink: #142c49;
+  --muted: #384a60;
+  --accent: #2359a3;
+  --line: #d3deeb;
+  --soft-line: #dde6f0;
+  --accent-soft: #eef5ff;
 }
 
 *,
@@ -37,7 +37,7 @@ body {
 }
 
 ::selection {
-  background: rgba(199, 157, 89, 0.28);
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
 }
 
 a {
@@ -51,7 +51,7 @@ a:hover {
 }
 
 a:focus-visible {
-  outline: 3px solid rgba(79, 120, 129, 0.28);
+  outline: 3px solid var(--accent);
   outline-offset: 4px;
 }
 
@@ -62,7 +62,7 @@ a:focus-visible {
   min-height: 1160px;
   padding: 54px 62px 44px;
   overflow-wrap: anywhere;
-  border: 2px solid var(--ink);
+  border: 2px solid var(--line);
   border-radius: 2px;
   background: var(--paper);
 }
@@ -91,7 +91,7 @@ p {
 
 h1 {
   margin: 0;
-  color: #18314a;
+  color: var(--ink);
   font-size: clamp(2.75rem, 7vw, 3.625rem);
   font-weight: 800;
   line-height: 1;
@@ -140,7 +140,7 @@ h3 {
   align-items: center;
   margin: 0;
   padding: 0 0 10px;
-  border-bottom: 1.5px solid var(--line);
+  border-bottom: 1.5px solid var(--accent);
   border-radius: 0;
   background: transparent;
   color: var(--ink);
@@ -154,7 +154,7 @@ h3 {
   padding: 24px 26px;
   border: 1.5px solid var(--line);
   border-radius: 2px;
-  background: rgba(255, 255, 255, 0.42);
+  background: var(--panel);
 }
 
 .highlight-grid {
@@ -176,7 +176,7 @@ h3 {
   padding: 21px 24px;
   border: 1.5px solid var(--line);
   border-radius: 2px;
-  background: rgba(255, 255, 255, 0.42);
+  background: var(--panel);
   text-align: left;
 }
 
@@ -211,7 +211,7 @@ h3 {
   border-radius: 18px;
   background: var(--paper);
   box-shadow: 0 16px 34px rgba(31, 38, 48, 0.14);
-  color: #3f4b5a;
+  color: var(--ink);
   font-size: 0.84rem;
   font-style: normal;
   font-weight: 800;
@@ -327,7 +327,7 @@ h3 {
   align-items: center;
   min-height: 26px;
   padding: 2px 8px;
-  border: 1px solid rgba(79, 120, 129, 0.45);
+  border: 1px solid color-mix(in srgb, var(--accent) 20%, var(--paper));
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent);
@@ -404,7 +404,7 @@ h3 {
 
 .profile-copy {
   border-left-width: 3px;
-  border-left-color: var(--gold);
+  border-left-color: var(--accent);
 }
 
 @media (max-width: 720px) {
